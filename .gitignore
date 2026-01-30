@@ -7,3 +7,5 @@ node_modules
 test-ledger
 scripts/*.js
 .env
+.nvmrc
+*.swp
