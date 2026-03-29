@@ -1,3 +1,4 @@
+*.swp
 .vscode
 .anchor
 .DS_Store
