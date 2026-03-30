@@ -33,7 +33,7 @@ security_txt! {
     acknowledgements: "DCF = (CF1 / (1 + r)^1) + (CF2 / (1 + r)^2) + ... (CFn / (1 + r)^n)"
 }
 
-declare_id!("pbPPQH7jyKoSLu8QYs3rSY3YkDRXEBojKbTgnUg7NDS");
+declare_id!("8rdG4bhQaScxvjfYMhRFHxysvuPFkmx8ZbNpF3pd1PNu");
 
 #[program]
 pub mod price_based_performance_package {

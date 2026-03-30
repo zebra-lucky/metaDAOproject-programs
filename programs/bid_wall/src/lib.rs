@@ -22,7 +22,7 @@ security_txt! {
     acknowledgements: "DCF = (CF1 / (1 + r)^1) + (CF2 / (1 + r)^2) + ... (CFn / (1 + r)^n)"
 }
 
-declare_id!("WALL8ucBuUyL46QYxwYJjidaFYhdvxUFrgvBxPshERx");
+declare_id!("3iP4e75cApRx3XfhF4eesvD23FaVPSyZyGK4p7G522vr");
 
 pub mod usdc_mint {
     use anchor_lang::prelude::declare_id;

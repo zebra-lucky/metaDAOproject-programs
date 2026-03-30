@@ -18,7 +18,7 @@ pub mod constants {
     pub const MAX_SQRT_PRICE: u128 = 79226673521066979257578248091;
 }
 
-declare_id!("cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG");
+declare_id!("Ds2MfuQQvFLBJcsxN28LTfcyx9ChBdSkdES9E6YPBg8X");
 
 #[program]
 pub mod damm_v2_cpi {

@@ -23,7 +23,7 @@ security_txt! {
     acknowledgements: "DCF = (CF1 / (1 + r)^1) + (CF2 / (1 + r)^2) + ... (CFn / (1 + r)^n)"
 }
 
-declare_id!("MooNyh4CBUYEKyXVnjGYQ8mEiJDpGvJMdvrZx1iGeHV");
+declare_id!("Egrvzmbkze24Z1xYPQBnyuZgJhMgSiizkXoY9nnHv1g8");
 
 pub const TOKEN_SCALE: u64 = 1_000_000;
 
