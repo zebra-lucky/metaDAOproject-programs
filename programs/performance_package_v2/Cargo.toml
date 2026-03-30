@@ -17,8 +17,8 @@ default = []
 production = []
 
 [dependencies]
-anchor-lang = { version = "0.29.0", features = ["init-if-needed", "event-cpi"] }
-anchor-spl = "0.29.0"
+anchor-lang = { version = "0.32.1", features = ["init-if-needed", "event-cpi"] }
+anchor-spl = "0.32.1"
 solana-security-txt = "1.1.1"
 mint_governor = { path = "../mint_governor", features = ["cpi"] }
 futarchy = { path = "../futarchy", features = ["cpi"] }

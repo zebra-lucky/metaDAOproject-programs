@@ -22,7 +22,7 @@
     ]
   },
   "dependencies": {
-    "@coral-xyz/anchor": "=0.29.0",
+    "@coral-xyz/anchor": "=0.32.1",
     "@inquirer/prompts": "^7.3.3",
     "@metadaoproject/futarchy": "./sdk",
     "@metaplex-foundation/mpl-token-metadata": "^3.2.0",
